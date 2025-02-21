@@ -172,6 +172,8 @@ netstat -ltnp | grep :3000
 <details>
 <summary>Exercise 8, 9: Start NodeJs App with Service user & Log Directory </summary>
  <br />
+ 
+Execute script with sudo command
 
 **script**
 ```sh
@@ -239,8 +241,6 @@ ps aux | grep node | grep -v grep
 # display that nodejs is running on port 3000
 netstat -ltnp | grep :3000
 ```
-
-Execute script with sudo command
 
 </details>
 
