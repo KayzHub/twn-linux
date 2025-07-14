@@ -32,7 +32,7 @@ _Just click on "run online" and it will spin up a new Mint OS machine for you_
 apt update
 apt install -y default-jre
 
-java_version=$(java -version 2>&1 > /dev/null  | grep "java version\|openjdk version" | awk '{print substr($3,2,2)}')
+java_version=$(java -version 2>&1 | grep "java version\|openjdk version" | awk '{print substr($3,2,2)}')
 
 if [ "$java_version" == "" ]
 then
